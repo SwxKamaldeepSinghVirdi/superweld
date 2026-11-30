@@ -2479,17 +2479,6 @@
   ],
   "users": [
     {
-      "id": "usr-mx08zydd",
-      "phone": "9999999999",
-      "name": "Test User",
-      "company": "Green Mills",
-      "city": "Jammu",
-      "email": "kamaldeepsinghvirdi18@gmail.com",
-      "consentGiven": true,
-      "createdAt": "2026-11-28T10:09:01.633Z",
-      "lastLoginAt": "2026-11-28T10:21:47.793Z"
-    },
-    {
       "id": "usr-mx07mqoi",
       "phone": "9419784681",
       "name": "Kamaldeep Singh",

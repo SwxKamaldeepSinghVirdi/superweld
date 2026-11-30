@@ -658,7 +658,7 @@ PLANT & OPERATOR INPUTS:
       store.analytics.aiCallsCount += 1;
       const response = await generateWithFallback(
         ai,
-        ['gemini-4-hydrogen', 'gemini-2.5-flash', 'gemini-3.8-flash', 'gemini-2.5-pro'],
+        ['gemini-3.8-flash', 'gemini-3.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-4-hydrogen'],
         {
           contents: {
             parts: [...imageParts, { text: promptText }]
@@ -786,7 +786,7 @@ PLANT & OPERATOR INPUTS:
       saveStore(store);
       const response = await generateWithFallback(
         ai,
-        ['gemini-4-hydrogen', 'gemini-2.5-flash', 'gemini-3.8-flash', 'gemini-2.5-pro'],
+        ['gemini-3.8-flash', 'gemini-3.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-4-hydrogen'],
         {
           contents: `You are JALGURU (Superweld Wastewater Plant Doctor). Answer the plant operator's follow-up question in ${lang === 'hi' ? 'Hindi' : 'English'} (2–4 concise, practical sentences).
 Only reference Superweld products listed below; never invent doses; remind the user to confirm final dosing with Superweld technical staff if major changes are needed.
@@ -836,7 +836,7 @@ Operator Question: ${message.trim()}`
       saveStore(store);
       const response = await generateWithFallback(
         ai,
-        ['gemini-2.5-flash', 'gemini-3.5-flash', 'gemini-3.8-flash', 'gemini-2.5-flash-lite'],
+        ['gemini-3.8-flash', 'gemini-3.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'],
         {
           contents: {
             parts: [
